@@ -4,6 +4,10 @@
 
 «Магія поруч» — аніме-серіал.
 
+## Стиль серіалу
+
+- `the established premium contemporary magical anime series`
+
 ## Персонажі
 
 ### Мія
