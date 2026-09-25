@@ -2,7 +2,7 @@
 
 ## 2026-09-25
 
-Зафіксовано 23 завершені використані теми брелків:
+Зафіксовано 25 завершених використаних тем брелків:
 
 1. Cartoon Network — логотип CN — Cartoon Network.
 2. Кнопковий мобільний телефон початку 2010-х — generic / без бренду.
@@ -27,5 +27,12 @@
 21. Johnny Bravo — Johnny Bravo.
 22. Dexter — Dexter’s Laboratory.
 23. Samurai Jack — Samurai Jack.
+24. Місяць — оригінальний дизайн.
+25. Кришталевий череп — оригінальний дизайн.
 
 Затверджено permanent scene: реальний робочий стіл, суцільний pastel kawaii anime mural на всій видимій стіні та незмінний старий жовтий boxing-glove keychain на стіні. У кожній наступній роботі змінюється тільки один featured keychain на столі.
+
+### Затверджені виробничі рішення для нових робіт
+
+- №24 «Місяць»: повноцінна тривимірна реалістична мініатюра Місяця з детальним фізичним рельєфом кратерів і lunar maria; matte stone-like resin; металеве кріплення → короткий металевий ланцюжок → split ring; без glow, fantasy effects або flat printed charm.
+- №25 «Кришталевий череп»: повністю тривимірний прозорий skull із premium optical crystal; реалістична refraction, dispersion, внутрішні відбиття та стримані природні spectral highlights; polished metal attachment → короткий металевий ланцюжок → split ring; красивий premium collectible без horror, magic, occult aesthetic або glowing eyes.
