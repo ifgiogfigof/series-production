@@ -36,3 +36,9 @@
 
 - №24 «Місяць»: повноцінна тривимірна реалістична мініатюра Місяця з детальним фізичним рельєфом кратерів і lunar maria; matte stone-like resin; металеве кріплення → короткий металевий ланцюжок → split ring; без glow, fantasy effects або flat printed charm.
 - №25 «Кришталевий череп»: повністю тривимірний прозорий skull із premium optical crystal; реалістична refraction, dispersion, внутрішні відбиття та стримані природні spectral highlights; polished metal attachment → короткий металевий ланцюжок → split ring; красивий premium collectible без horror, magic, occult aesthetic або glowing eyes.
+
+### Обкладинка колекції
+
+- Завершено й затверджено окрему обкладинку «Колекція брилків» для Studio.
+- Візуальна концепція обкладинки: established cozy real-world collector workspace з реальним дерев'яним столом, full-wall pastel kawaii anime mural і незмінним старим жовтим boxing-glove keychain у фоні; на столі один нейтральний premium collectible як центральний образ усієї колекції, без прив'язки до конкретної вже використаної теми.
+- Обкладинка: premium cinematic / photorealistic macro product aesthetic, без тексту, логотипів, людей, упаковки, колажу та множини featured keychains.
