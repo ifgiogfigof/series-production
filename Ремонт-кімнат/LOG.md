@@ -8,3 +8,10 @@
 - Стара спальня.
 
 Затверджено виробничу структуру з 6 етапів для кожної теми: BEFORE → Preparation → Demolition → Rough construction / infrastructure → Final finishing → Installation. Усі етапи однієї теми зберігають точну continuity тієї самої кімнати, камери, перспективи, геометрії та постійної архітектури.
+
+### Обкладинка колекції
+
+- Завершено й затверджено окрему обкладинку «Ремонт кімнат» для Studio.
+- Концепція: одна безперервна реальна житлова кімната з незмінною архітектурною геометрією візуально проходить через трансформацію old → stripped → rebuilt → finished; різні стани ремонту природно переходять один в один по фізичних поверхнях тієї самої кімнати.
+- Обкладинка не використовує split-screen, вертикальну межу чи collage; ті самі стіни, вікно, стеля та підлога залишаються геометрично безперервними.
+- Візуальний принцип: photorealistic professional renovation photography, realistic construction materials, natural daylight і strong architectural composition; без тексту, людей, workers, labels або arrows.
