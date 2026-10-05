@@ -1,64 +1,101 @@
 # SLAVÉ — HANDOFF
 
 ## Поточний стан
-Поточний проєкт — **SLAVÉ**, вигадане ultra-premium тюнінг-ательє.
+Активний проєкт — **SLAVÉ**, fictional ultra-premium bespoke automotive tuning atelier / design house.
 
-## Затверджено
-- Назва: **SLAVÉ**.
-- Основний герб: складний shield emblem з абстрактною S, темним металом і чорним крапчастим каменем.
-- Малий знак: плоска одноколірна версія герба.
-- Wordmark: білий кастомний **SLAVÉ** з двома частинами розділеного щита по боках.
-- Матеріальна мова: кольорова premium leather + чорний крапчастий SLAVÉ material + темний/сатиновий метал.
-- Чорна шкіра не є базовою для bespoke салонів SLAVÉ.
-- Перший успішний steering-wheel concept — помаранчевий.
-- Флагманське ательє: світлий monumental presentation space з центральною чорною SLAVÉ wall, lounge, material gallery, design table та vehicle presentation zone.
-- Інтер'єр має читатися як tuning atelier / bespoke design house, не dealership.
+## Затверджена база бренду
+- Main sculptural SLAVÉ shield.
+- Proprietary jet-black speckled mineral composite: tiny irregular white/pale-grey inclusions; **no long veins/cracks**.
+- Flat monochrome crest for small applications.
+- Final cold-white custom **SLAVÉ wordmark** + split-shield side elements.
+- Material formula: colored premium leather + black speckled SLAVÉ material + titanium/metal.
+- Orange steering-wheel concept is an approved design-language sample.
+- Flagship atelier environment is approved; preserve its architecture unless asked to redesign.
 
-## Обов'язковий workflow автомобіля
-1. Вибрати базовий автомобіль.
-2. Створити та затвердити **одну канонічну версію SLAVÉ**.
-3. Зафіксувати її exterior та interior design.
-4. Тільки після цього будувати photo carousel.
-5. Кожен наступний кадр — та сама фізична машина, а не новий redesign.
-6. Незмінні: кузов, widebody, колір, диски, посадка, aero, вихлоп, салон, матеріали, кермо, герб, wordmark і дрібні затверджені деталі.
-7. Для continuity використовувати вже затверджені кадри цієї машини як design anchors.
+## SLAVÉ Cullinan No. 001
+- Base: Rolls-Royce Cullinan Series II.
+- Exterior: deep oxblood/dark wine metallic, dark satin titanium, black-speckled mineral accents.
+- Approved canonical shots:
+  - front 3/4 hero — 16:9;
+  - rear 3/4 — 16:9.
+- Exact interior palette is not approved yet.
+- Main carousel format: **16:9**.
+- If returning to vehicle carousel, next planned shot: **strict rear 16:9**, centered/symmetrical, using approved rear 3/4 as primary continuity anchor and front 3/4 as secondary.
 
-### Базова SLAVÉ carousel
-- hero front 3/4;
-- rear 3/4;
-- strict rear;
-- front з відкритим капотом / engine bay;
-- driver cockpit;
-- center-console macro;
-- rear-cabin / interior overview.
+## Performance ladder
+- **POLIZZI — 700+**
+- **TULIMIERO — 900+**
+- **LACERTOSA — 1200+**
+- **ESPOSITO — 1500+**
+- **DE VINCENZO — 2000+**
 
-Додатково за потреби: strict front, side profile, wheels/brakes, diffuser/exhaust, seats, door cards, engine details та інші detail shots.
+### Approved performance masters
+- POLIZZI: Gold + Silver + Black.
+- TULIMIERO: Imperial/Royal Purple.
+- LACERTOSA: Blood Red.
+- ESPOSITO: Forged Heat Titanium.
+- DE VINCENZO: original black-panther mascot; panther replaces central S as hero.
 
-## Правило зразків і описів
-Коли користувач просить «роби опис»:
-1. Спочатку написати **Прикріпити:**.
-2. Назвати точний мінімальний набір зразків.
-3. Чітко вказати роль кожного: машина/design continuity, потрібний ракурс/композиція, ательє/environment, герб, wordmark, кермо/material distribution тощо.
-4. Потім дати готовий англомовний generation description.
-5. Не перевантажувати attachments.
-6. Якщо елемент уже затверджений, прямо вимагати preserve/reproduce exactly; не дозволяти генератору його redesign-ити.
+### Performance crest rules
+- Keep common SLAVÉ shield/layered architecture and black-speckled mineral.
+- Tier name + power **only at bottom** in thin outlined section over exposed mineral.
+- No tier name across S.
+- No solid lower metal plaque.
+- For DE VINCENZO use the approved panther, not an S and not a Hellcat/SRT copy.
 
-Надані користувачем кадри стороннього tuning-проєкту використовуються як зразок **типів ракурсів, композиції та структури повної автомобільної каруселі**, а не як дизайн SLAVÉ для копіювання.
+## Engine badges — CURRENT ACTIVE TASK
+Approved master: **POLIZZI 700+ Gold horizontal engine badge**.
 
-## Найважливіші зразки
-- фінальний повний герб SLAVÉ;
-- фінальний білий wordmark SLAVÉ з split-shield elements;
-- успішне помаранчеве кермо;
-- успішний інтер'єр флагманського ательє;
-- після створення першої машини — її затверджені exterior/interior кадри як головні continuity anchors.
+Master geometry:
+- horizontal elongated faceted plaque, approx. 3:1;
+- chamfered corners;
+- thin metal perimeter;
+- exposed black-speckled mineral interior;
+- left sculptural S;
+- thin vertical divider;
+- right: small SLAVÉ / large tier name / power;
+- near-frontal product presentation on black.
 
-## Наступний крок
-Вибрати **перший автомобільний проєкт SLAVÉ**, створити його канонічний дизайн, а вже потім послідовно зібрати повну карусель.
+### Exact next order
+1. **POLIZZI 700+ SILVER engine badge** — exact same physical plaque; only champagne/gold metal → cool silver/brushed titanium.
+2. **POLIZZI 700+ BLACK engine badge** — exact same geometry; blackened titanium/dark anthracite with readable graphite facets.
+3. TULIMIERO 900+ Purple — same master architecture.
+4. LACERTOSA 1200+ Blood Red — same architecture.
+5. ESPOSITO 1500+ Forged Heat — same architecture.
+6. DE VINCENZO 2000+ — same plaque architecture, but replace left S with approved panther.
 
-## Не робити
-- Не використовувати SVT/SLV як затверджений основний badge.
-- Не робити generic чорний салон як дефолт SLAVÉ.
-- Не перетворювати ательє на автосалон.
-- Не замінювати складний герб звичайною літерою S.
-- Не дозволяти генератору довільно змінювати затверджений wordmark.
-- Не генерувати кожен ракурс автомобіля як окремий новий дизайн.
+**Never generate all engine badges together. One badge at a time.**
+
+## Component-branding rule
+Do not turn the car into a logo catalogue.
+
+- **SLAVÉ = maker/part identity.**
+- **Performance tier name = vehicle specification.**
+- Headrests: final SLAVÉ wordmark only.
+- Exhaust: SLAVÉ wordmark only; no tier badge required.
+- Wheels / center caps: SLAVÉ wordmark only.
+- Gear selector / КПП: can be a bespoke SLAVÉ physical component; tier branding is not required.
+- Performance identity is concentrated on main performance crest, engine identification and appropriate spec/serial plaque.
+- DE VINCENZO panther may be used as a restrained performance mascot where specifically appropriate.
+
+## Image-description workflow
+When asked «роби опис»:
+1. **Прикріпити:** exact minimal samples.
+2. State the role of each sample.
+3. Give ready English generation description.
+4. Approved geometry/design = preserve/reproduce exactly.
+5. Keep samples role-separated and minimal.
+6. For a new angle of a canonical car, use approved current-car images as continuity anchors.
+
+## Do not
+- Do not revive SVT/SLV.
+- Do not use long marble veins/cracks in SLAVÉ mineral.
+- Do not default bespoke interiors to generic black leather.
+- Do not turn atelier into a dealership.
+- Do not casually alter final wordmark geometry.
+- Do not redesign the car between carousel angles.
+- Do not copy third-party tuner logos/wordmarks.
+- Do not plaster performance tier names across headrests, exhaust, wheels or every component.
+
+## Immediate next step
+Create **POLIZZI 700+ SILVER engine badge** from the approved POLIZZI Gold engine-badge master, preserving geometry exactly. Then BLACK. Only after both are approved move to TULIMIERO.
