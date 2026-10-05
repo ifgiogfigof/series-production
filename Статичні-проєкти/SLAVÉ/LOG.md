@@ -3,23 +3,53 @@
 ## 2026-10-05 — кардинальний перезапуск проєкту
 - Проєкт сформовано як вигадане ultra-premium automotive tuning atelier **SLAVÉ**.
 - Назву SLAVÉ прийнято як основну назву бренду/ательє.
-- Відмовилися від скорочень SVT та SLV як основних автомобільних бейджів; напрям зміщено до власного S-based emblem.
-- Розроблено основний складний щит SLAVÉ. Затверджено складну скульптурну S-геометрію, темний метал і чорний камінь із дрібними світлими мінеральними крапинками.
-- Відкинуто варіант із довгими мармуровими прожилками/тріщинами.
-- Перевірено плоску версію знака на кермі.
-- Встановлено принцип кольорової premium leather замість generic black leather як базової мови салонів.
-- Створено успішний концепт помаранчевого керма з чорними крапчастими вставками.
-- Створено фінальний білий wordmark SLAVÉ з кастомними буквами та split-shield side elements.
-- Розроблено і прийнято сильний напрям флагманського інтер'єру SLAVÉ tuning atelier.
-- Зафіксовано, що точне відтворення wordmark у майбутніх фінальних сценах треба контролювати окремо.
+- Відмовилися від SVT/SLV як основних badges.
+- Затверджено основний sculptural shield emblem, black speckled mineral material і правило без довгих marble veins/cracks.
+- Затверджено flat crest для малих applications.
+- Затверджено фінальний білий custom SLAVÉ wordmark зі split-shield side elements.
+- Встановлено material language: expressive colored premium leather + black speckled SLAVÉ material + metal.
+- Затверджено orange steering-wheel design-language sample.
+- Затверджено flagship atelier direction: світлий monumental presentation hall, central black SLAVÉ wall, lounge, material gallery, design table, high-CRI vehicle zone.
 
 ## 2026-10-05 — production workflow автомобілів
-- Уточнено, що автомобільний проєкт не складається з незалежних генерацій різних ракурсів.
-- Спочатку створюється й затверджується одна канонічна машина SLAVÉ.
-- Після затвердження формується повний photo carousel тієї самої машини зі стабільними кузовом, widebody, кольором, дисками, посадкою, салоном, матеріалами, кермом і брендингом.
-- Зафіксовано базовий coverage: front 3/4 hero, rear 3/4, strict rear, open-hood engine shot, driver cockpit, center-console macro, rear-cabin/interior overview.
-- За потреби додаються front, side profile та окремі exterior/interior detail shots.
-- Надані користувачем кадри чужого tuning-проєкту визначені як зразок **структури каруселі та ракурсів**, а не як дизайн для копіювання.
-- Для кожного наступного кадру попередньо затверджені зображення машини мають використовуватися як continuity/design anchors.
-- Уточнено правило описів: спочатку **Прикріпити:** з точними зразками та їх ролями, потім англомовний generation description.
-- Наступний великий етап: вибрати перший автомобіль для повного проєкту SLAVÉ.
+- Зафіксовано принцип: спочатку одна канонічна машина, потім повний photo carousel тієї самої фізичної машини.
+- Незмінними між кадрами є кузов, widebody, paint, wheels, stance, aero, exhaust, interior, materials, steering wheel та branding.
+- Базовий coverage: front 3/4, rear 3/4, strict rear, open-hood engine shot, driver cockpit, center-console macro, rear-cabin overview.
+- Основний формат SLAVÉ carousel зафіксовано як **16:9**; 9:16 — optional social adaptation.
+- Сторонні tuning images використовуються лише як samples of angle/composition/coverage.
+- Для описів зафіксовано workflow: **Прикріпити:** → мінімальні role-separated samples → English generation description.
+
+## 2026-10-05 — SLAVÉ Cullinan No. 001
+- Першим build обрано Rolls-Royce Cullinan Series II.
+- Затверджено exterior direction: deep oxblood/dark wine metallic, dark satin titanium, black-speckled SLAVÉ mineral accents.
+- Затверджено canonical 16:9 front 3/4 hero: low stance, widened arches/body kit, bespoke multi-spoke wheels, sophisticated aggressive front treatment.
+- Затверджено canonical 16:9 rear 3/4: та сама машина, widened rear, black-speckled diffuser/lower bumper, integrated rectangular exhaust openings.
+- Exact interior palette поки не затверджена.
+- Наступним exterior carousel angle залишено strict rear 16:9, якщо production order не зміниться.
+
+## 2026-10-05 — performance tier system
+- Сформовано ladder: **POLIZZI 700+ / TULIMIERO 900+ / LACERTOSA 1200+ / ESPOSITO 1500+ / DE VINCENZO 2000+**.
+- Зафіксовано architecture performance crest: SLAVÉ shield + black-speckled mineral + central S; tier name/power тільки в нижній thin outlined section.
+- Відкинуто tier-name text через central S і solid metal lower plaque.
+- Затверджено POLIZZI 700+ Gold base/master, а також Silver і Black variants.
+- Затверджено TULIMIERO 900+ Imperial/Royal Purple master.
+- Затверджено LACERTOSA 1200+ Blood Red master.
+- Затверджено ESPOSITO 1500+ Forged Heat Titanium master: graphite/smoked bronze/burnt copper/molten amber без rainbow burnt-titanium ефекту.
+- Для DE VINCENZO 2000+ створено окремий оригінальний black-panther performance mascot. Panther замінює central S у головному crest і може існувати standalone.
+
+## 2026-10-05 — engine badge system
+- Перша спроба показати кілька engine badges разом дала змішаний composite; workflow виправлено на **one badge at a time**.
+- Затверджено POLIZZI 700+ Gold horizontal engine badge як master physical architecture.
+- Badge: elongated faceted horizontal plaque ~3:1, chamfered corners, thin champagne/gold titanium perimeter, exposed black-speckled mineral field, sculptural S left, vertical divider, small SLAVÉ + POLIZZI + 700+ right.
+- Перед переходом до інших tiers потрібно зробити POLIZZI engine badge у **Silver** та **Black**, з exact same geometry.
+- Потім: TULIMIERO Purple → LACERTOSA Blood Red → ESPOSITO Forged Heat → DE VINCENZO Panther, по одному.
+
+## 2026-10-05 — component branding hierarchy
+- Відкинуто ідею розносити performance tier branding по кожній деталі.
+- Зафіксований принцип: **SLAVÉ = maker identity; performance name = vehicle specification.**
+- На headrests, exhaust і wheels/center caps — просто фінальний **SLAVÉ wordmark**, без tier names.
+- Performance identity лишається на головному performance crest, engine identification і доречній spec/serial identification.
+- Gear selector/КПП може бути bespoke SLAVÉ component, але performance-name branding не обов'язковий.
+- Exhaust може бути власною SLAVÉ конструкцією, але окремий performance badge не потрібен.
+
+---
