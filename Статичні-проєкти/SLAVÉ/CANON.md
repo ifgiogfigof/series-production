@@ -56,12 +56,15 @@
 - Сторонні tuning images — лише зразки camera/angle/composition/coverage, не дизайн для копіювання.
 
 ## Перший build — SLAVÉ Cullinan No. 001
-- База: Rolls-Royce Cullinan Series II.
-- Затверджений exterior direction: deep oxblood/dark wine metallic, майже чорний у тіні з burgundy depth у світлі; dark satin titanium замість bright chrome; black speckled SLAVÉ mineral accents.
-- Затверджений canonical front 3/4 hero, 16:9: aggressive but sophisticated front treatment, Cullinan identity retained, bespoke multi-spoke wheels, low stance, widened arches/body kit, black-speckled lower/aero accents.
-- Затверджений canonical rear 3/4, 16:9: та сама машина, wheels/stance/widened rear arches, black-speckled lower bumper/diffuser, rectangular exhaust openings integrated at the sides.
-- Точна палітра салону ще не затверджена.
-- Наступний exterior carousel shot: strict rear 16:9, якщо цей етап не буде змінено окремою командою.
+- База: Rolls-Royce Cullinan Series II; performance package: **POLIZZI 700+**.
+- Exterior: deep oxblood/dark wine metallic, dark satin titanium, black-speckled SLAVÉ mineral accents; затверджені кузов, widebody, stance, aero та integrated rectangular exhaust зберігаються.
+- Базова **7-кадрова карусель 16:9 завершена**: front 3/4, rear 3/4, strict rear, engine bay, driver POV, center-console macro, rear-cabin.
+- Engine-bay кадр, driver POV, center-console macro і rear-cabin затверджені. Не вигадувати точні значення палітри/матеріалів поза затвердженими visual anchors.
+- Новий затверджений **SLAVÉ forged monoblock wheel master**: суцільна масивна CNC face, не multi-spoke. Попередні multi-spoke замінені як поточний wheel master.
+- Front 3/4 і rear 3/4 перевзуті на monoblock та затверджені.
+- Strict rear мав бути перевзутий на monoblock; показаний/затверджений результат цього оновлення **не підтверджений**. Завершення базової каруселі не означає затвердження strict rear після заміни wheel master.
+- Готовий approved exterior **POLIZZI 700+ badge** встановлений на front 3/4 за переднім колесом, на боковій поверхні переднього крила. **Front 3/4 фінально затверджений: monoblock + POLIZZI 700+.**
+- Badge компактний, фізичний, OEM-style, з коректною перспективою; exact approved typography, 700+, SLAVÉ identity, metal та black mineral field зберігаються без редизайну. Не збільшувати для читабельності та не дублювати.
 
 ## Performance tiers
 Затверджена лінійка:
@@ -70,6 +73,10 @@
 - **LACERTOSA — 1200+**
 - **ESPOSITO — 1500+**
 - **DE VINCENZO — 2000+**
+
+### Performance tier policy
+- **SLAVÉ завжди бренд.** POLIZZI / TULIMIERO / LACERTOSA / ESPOSITO / DE VINCENZO застосовуються лише коли реально застосовано відповідний performance package.
+- Tier name не є універсальним брендом для всіх SLAVÉ автомобілів або компонентів.
 
 ### Performance crest architecture
 - Великий фізичний performance crest базується на SLAVÉ shield і зберігає layered architecture та black speckled mineral substrate.
@@ -93,15 +100,11 @@
 - Mascot може жити окремо на малих performance applications.
 
 ## Engine badge system
-- Для кожного performance tier передбачений dedicated engine identification badge.
-- Затверджений **POLIZZI 700+ horizontal engine badge** є master architecture для всієї лінійки.
-- Форма: компактна горизонтальна plaque приблизно 3:1, elongated faceted rectangle з chamfered corners.
-- Thin machined metal perimeter; exposed black-speckled mineral interior; left sculptural S; central thin vertical divider; right hierarchy: small SLAVÉ / tier name / power.
-- POLIZZI master: champagne/gold brushed titanium + black-speckled mineral.
-- POLIZZI engine badge ще потрібно завершити у **Silver** і **Black** finish variants, не змінюючи геометрію.
-- Після цього по одному створюються TULIMIERO 900+ Purple, LACERTOSA 1200+ Blood Red, ESPOSITO 1500+ Forged Heat.
-- DE VINCENZO 2000+: та сама physical plaque architecture, але left S замінюється затвердженою panther.
-- Не генерувати всю серію engine badges одним кадром; кожен badge робити й затверджувати окремо.
+- **Перший етап закрито як систему/описи** для POLIZZI Gold/Silver/Black, TULIMIERO Purple, LACERTOSA Blood Red, ESPOSITO Forged Heat та DE VINCENZO Panther.
+- Це **не підтвердження**, що всі згенеровані badge-зображення були окремо візуально перевірені й затверджені. Для такого статусу потрібне окреме явне підтвердження.
+- Затверджений POLIZZI 700+ Gold horizontal engine badge — master physical architecture: elongated faceted plaque приблизно 3:1, chamfered corners, thin machined metal perimeter, exposed black-speckled mineral field, left sculptural S, thin vertical divider, right small SLAVÉ / tier name / power.
+- Finish variants і tiers зберігають master geometry; у DE VINCENZO left S замінюється approved panther.
+- Для подальшої генерації/перевірки: one badge at a time, exact approved anchors, без composite всієї серії.
 
 ## Branding hierarchy на деталях
 - Не брендувати performance-назвою кожну деталь автомобіля.
@@ -110,6 +113,11 @@
 - Performance identity концентрується на великому performance crest, engine identification та доречній spec/serial identification.
 - Селектор/КПП може бути власною SLAVÉ physical detail, але performance-name branding там не є обов'язковим.
 - Вихлоп може бути конструктивно SLAVÉ, але не потребує окремого performance badge.
+
+## Делегована відповідальність Сонечка
+- Сонечку делеговано систематизацію steering-wheel airbag/badge, donor OEM integration, center console, selector/КПП та small-component branding.
+- Це відповідальність за систематизацію; не автоматичне підтвердження готовності або візуального затвердження кожного компонента.
+- Headrests, exhaust, wheels/center caps: **SLAVÉ wordmark only**, без tier branding.
 
 ## Робоче правило зображень
 - На «роби опис»: спочатку **Прикріпити:** + точний мінімальний набір зразків і роль кожного; потім готовий англомовний generation description.
@@ -123,8 +131,7 @@
 - Не копіювати чужі logos/wordmarks.
 
 ## Статус
-- Айдентика, матеріальна мова, steering-wheel language та flagship atelier сформовані.
-- Перший build обраний: **SLAVÉ Cullinan No. 001**; canonical front 3/4 і rear 3/4 затверджені.
-- Performance ladder і основні crest masters затверджені.
-- DE VINCENZO panther mascot затверджений.
-- POLIZZI Gold horizontal engine badge затверджений як master architecture.
+- База бренду, performance ladder, crest masters і DE VINCENZO panther збережені.
+- Engine-badge system: перший етап закритий як система/описи; індивідуальна перевірка всіх зображень не заявляється.
+- Cullinan No.001 — POLIZZI 700+; базова карусель завершена; актуальні front/rear 3/4 на monoblock затверджені, front 3/4 з exterior badge фінально затверджений.
+- Strict rear на monoblock потребує перевірки/доробки й явного затвердження.

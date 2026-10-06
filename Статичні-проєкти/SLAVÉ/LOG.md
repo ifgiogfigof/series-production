@@ -53,3 +53,16 @@
 - Exhaust може бути власною SLAVÉ конструкцією, але окремий performance badge не потрібен.
 
 ---
+
+## 2026-10-06 — checkpoint і закриття сесії
+- Поточні CANON.md, LOG.md і HANDOFF.md спочатку fetched з GitHub; попередню історію збережено. Цей запис оновлює попередні робочі статуси від 2026-10-05.
+- Перший етап engine-badge system закрито як систему/описи. Не заявляється, що всі згенеровані badge-зображення були окремо візуально перевірені/затверджені.
+- Performance tier policy: SLAVÉ завжди бренд; POLIZZI/TULIMIERO/LACERTOSA/ESPOSITO/DE VINCENZO — лише за реально застосованого відповідного performance package.
+- Сонечку делеговано систематизацію steering-wheel airbag/badge, donor OEM integration, center console, selector/КПП та small-component branding.
+- Component rules підтверджено: headrests/exhaust/wheels-center-caps — SLAVÉ wordmark only, без tier branding.
+- Cullinan No.001 тепер POLIZZI 700+; engine bay, driver POV, center-console macro і rear-cabin затверджені; базова 7-кадрова карусель завершена.
+- Затверджено новий forged monoblock wheel master: суцільна масивна CNC face, не multi-spoke. Front 3/4 і rear 3/4 перевзуті та затверджені.
+- Strict rear мав бути перевзутий; показаний/затверджений strict-rear результат на monoblock не підтверджений. Це окремий незакритий continuity update після завершення базової каруселі.
+- Готовий exterior POLIZZI 700+ badge встановлений за переднім колесом на front 3/4; front 3/4 фінально затверджений з monoblock і badge.
+- Сесія закрита після checkpoint. Наступний старт: перевірити/доробити strict rear на monoblock, далі за потреби exterior POLIZZI badge continuity або наступна машина.
+- Джерело статусів: явний підсумок користувача та наданий preview розмови «Прочитати репозиторій» (6ac1255a-3410-83ed-ab79-cfe18b8feb4b); нова візуальна перевірка зображень у цьому checkpoint не проводилася.
