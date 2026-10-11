@@ -1,0 +1,103 @@
+name: Studio Video Brief
+run-name: "ТЗ для відео — ${{ inputs.topic }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Тема або задум відео"
+        required: true
+        type: string
+      project:
+        description: "Назва проєкту (необов'язково)"
+        required: false
+        type: string
+      video_format:
+        description: "Формат кадру"
+        required: true
+        type: choice
+        options:
+          - "9:16"
+          - "16:9"
+          - "1:1"
+      duration:
+        description: "Тривалість"
+        required: true
+        type: choice
+        options:
+          - "6–10 секунд"
+          - "15–30 секунд"
+          - "30–60 секунд"
+          - "Автоматично"
+      style:
+        description: "Візуальний стиль"
+        required: true
+        type: choice
+        options:
+          - "Кінематографічний"
+          - "3D CGI"
+          - "2D аніме"
+          - "Рекламний монтаж"
+          - "Підібрати автоматично"
+      platform:
+        description: "Платформа"
+        required: true
+        type: choice
+        options:
+          - "TikTok / Shorts / Reels"
+          - "YouTube"
+          - "Особистий проєкт"
+      language:
+        description: "Мова"
+        required: true
+        type: choice
+        options:
+          - "Українська"
+          - "Англійська"
+          - "Без озвучення"
+      voice:
+        description: "Озвучення"
+        required: true
+        type: choice
+        options:
+          - "За потреби"
+          - "Чоловічий"
+          - "Жіночий"
+          - "Без голосу"
+
+permissions:
+  contents: read
+
+jobs:
+  build-brief:
+    name: Створити ТЗ і промпт
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Отримати репозиторій
+        uses: actions/checkout@v4
+
+      - name: Підготувати Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Згенерувати ТЗ
+        env:
+          VIDEO_TOPIC: ${{ inputs.topic }}
+          VIDEO_PROJECT: ${{ inputs.project }}
+          VIDEO_FORMAT: ${{ inputs.video_format }}
+          VIDEO_DURATION: ${{ inputs.duration }}
+          VIDEO_STYLE: ${{ inputs.style }}
+          VIDEO_PLATFORM: ${{ inputs.platform }}
+          VIDEO_LANGUAGE: ${{ inputs.language }}
+          VIDEO_VOICE: ${{ inputs.voice }}
+        run: python .github/scripts/create_video_brief.py --output studio-video-brief/video-brief.md
+
+      - name: Завантажити ТЗ як артефакт
+        uses: actions/upload-artifact@v4
+        with:
+          name: studio-video-brief
+          path: studio-video-brief/video-brief.md
+          if-no-files-found: error
+          retention-days: 30
