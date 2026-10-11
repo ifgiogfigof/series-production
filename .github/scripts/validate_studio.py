@@ -2,6 +2,7 @@
 """Read-only structural checks for the series-production project archive."""
 
 import ast
+import json
 from pathlib import Path
 import sys
 
@@ -17,12 +18,19 @@ STUDIO_DOCS = (
     "STUDIO/LOG.md",
     "STUDIO/AUTOMATION-ARCHITECTURE.md",
     "STUDIO/CHECKPOINTS/README.md",
+    "STUDIO/TASK-QUEUE.json",
+    "STUDIO/PRODUCTION-REPORT-TEMPLATE.md",
+    "STUDIO/VIDEO-QA.md",
+    "STUDIO/RECOVERY.md",
 )
 AUTOMATION_FILES = (
     ".github/scripts/validate_studio.py",
     ".github/scripts/create_checkpoint.py",
+    ".github/scripts/studio_queue.py",
+    ".github/scripts/video_qa.py",
     ".github/workflows/studio-guard.yml",
     ".github/workflows/studio-checkpoint.yml",
+    ".github/workflows/studio-video-qa.yml",
 )
 PROJECT_ROOTS = ("Серіали", "Статичні-проєкти")
 
@@ -52,6 +60,16 @@ def main() -> int:
                 errors.append(f"Python syntax check failed for {relative}: {exc}")
         else:
             checked += 1
+
+    queue_path = ROOT / "STUDIO" / "TASK-QUEUE.json"
+    try:
+        queue = json.loads(queue_path.read_text(encoding="utf-8"))
+        if not isinstance(queue, dict) or queue.get("schema_version") != 1 or not isinstance(queue.get("tasks"), list):
+            errors.append("STUDIO/TASK-QUEUE.json must have schema_version=1 and a tasks list.")
+        else:
+            checked += 1
+    except (OSError, json.JSONDecodeError) as exc:
+        errors.append(f"Task queue JSON is invalid: {exc}")
 
     for root_name in PROJECT_ROOTS:
         project_root = ROOT / root_name
