@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only structural checks for the series-production project archive."""
 
+import ast
 from pathlib import Path
 import sys
 
@@ -14,6 +15,14 @@ STUDIO_DOCS = (
     "STUDIO/WORKFLOW.md",
     "STUDIO/RULES.md",
     "STUDIO/LOG.md",
+    "STUDIO/AUTOMATION-ARCHITECTURE.md",
+    "STUDIO/CHECKPOINTS/README.md",
+)
+AUTOMATION_FILES = (
+    ".github/scripts/validate_studio.py",
+    ".github/scripts/create_checkpoint.py",
+    ".github/workflows/studio-guard.yml",
+    ".github/workflows/studio-checkpoint.yml",
 )
 PROJECT_ROOTS = ("Серіали", "Статичні-проєкти")
 
@@ -28,6 +37,19 @@ def main() -> int:
             errors.append(f"Required studio memory file is missing: {relative}")
         elif not path.read_text(encoding="utf-8").strip():
             errors.append(f"Required studio memory file is empty: {relative}")
+        else:
+            checked += 1
+
+    for relative in AUTOMATION_FILES:
+        path = ROOT / relative
+        if not path.is_file():
+            errors.append(f"Required automation file is missing: {relative}")
+        elif path.suffix == ".py":
+            try:
+                ast.parse(path.read_text(encoding="utf-8"), filename=relative)
+                checked += 1
+            except (SyntaxError, UnicodeDecodeError) as exc:
+                errors.append(f"Python syntax check failed for {relative}: {exc}")
         else:
             checked += 1
 
