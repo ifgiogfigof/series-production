@@ -32,6 +32,11 @@ class TechTriageTests(unittest.TestCase):
         self.assertNotIn("abcd.efgh", cleaned)
         self.assertIn("[REDACTED]", cleaned)
 
+    def test_urls_are_redacted(self):
+        cleaned = redact("Issue at https://example.com/path?sig=private123")
+        self.assertNotIn("private123", cleaned)
+        self.assertIn("https://[REDACTED]", cleaned)
+
     def test_invalid_category_rejected(self):
         with self.assertRaises(ValueError):
             build_report("made-up", "P2", "symptom", "", "")
