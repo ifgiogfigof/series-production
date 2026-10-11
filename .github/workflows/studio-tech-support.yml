@@ -10,6 +10,12 @@ on:
         options:
           - flow-access
           - flow-generation
+          - flow-rate-limit
+          - policy-block
+          - model-feature-mismatch
+          - character-consistency
+          - reference-asset
+          - image-generation
           - prompt-start-frame
           - audio-dialogue
           - video-export
