@@ -96,6 +96,7 @@ SECRET_PATTERNS = (
     re.compile(r"(?i)(api[_ -]?key\s*[:=]\s*)\S+"),
     re.compile(r"(?i)(password\s*[:=]\s*)\S+"),
     re.compile(r"(?i)(token\s*[:=]\s*)\S+"),
+    re.compile(r"(?i)(https?://)\\S+"),
 )
 
 
