@@ -26,3 +26,9 @@ jobs:
           python-version: "3.12"
       - name: Validate studio documentation
         run: python .github/scripts/validate_studio.py
+      - name: Smoke-test checkpoint generator
+        run: |
+          python .github/scripts/create_checkpoint.py
+          checkpoint="$(find STUDIO/CHECKPOINTS -maxdepth 1 -type f -name 'checkpoint-*.md' -print -quit)"
+          test -n "$checkpoint"
+          test -s "$checkpoint"
