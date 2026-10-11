@@ -49,14 +49,9 @@ jobs:
           fi
           mkdir -p .qa-input
           if [ -n "$VIDEO_URL" ]; then
-            case "$VIDEO_URL" in
-              https://*) ;;
-              *) echo "Only HTTPS URLs are accepted." >&2; exit 2 ;;
-            esac
-            curl --fail --location --silent --show-error \
-              --proto '=https' --proto-redir '=https' \
-              --max-filesize 209715200 \
-              "$VIDEO_URL" --output .qa-input/input-video
+            # The downloader validates HTTPS/public destinations, refuses redirects,
+            # and enforces the size limit while streaming (not only from Content-Length).
+            python .github/scripts/download_public_video.py "$VIDEO_URL" .qa-input/input-video
             VIDEO_FILE=".qa-input/input-video"
           else
             case "$VIDEO_PATH" in
