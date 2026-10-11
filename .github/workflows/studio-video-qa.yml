@@ -1,0 +1,99 @@
+name: Studio Video QA
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_path:
+        description: "Repository-relative video path (use this OR video_url)"
+        required: false
+        type: string
+      video_url:
+        description: "Direct public HTTPS video URL, maximum 200 MB (use this OR video_path)"
+        required: false
+        type: string
+      reference_json:
+        description: "Optional repository-relative JSON with acceptance thresholds"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  video-qa:
+    name: Inspect generated video
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+
+      - name: Resolve input video
+        env:
+          VIDEO_PATH: ${{ inputs.video_path }}
+          VIDEO_URL: ${{ inputs.video_url }}
+        run: |
+          set -euo pipefail
+          if [ -n "$VIDEO_PATH" ] && [ -n "$VIDEO_URL" ]; then
+            echo "Provide video_path OR video_url, not both." >&2
+            exit 2
+          fi
+          if [ -z "$VIDEO_PATH" ] && [ -z "$VIDEO_URL" ]; then
+            echo "Provide a repository-relative video_path or a direct HTTPS video_url." >&2
+            exit 2
+          fi
+          mkdir -p .qa-input
+          if [ -n "$VIDEO_URL" ]; then
+            case "$VIDEO_URL" in
+              https://*) ;;
+              *) echo "Only HTTPS URLs are accepted." >&2; exit 2 ;;
+            esac
+            curl --fail --location --silent --show-error \
+              --proto '=https' --proto-redir '=https' \
+              --max-filesize 209715200 \
+              "$VIDEO_URL" --output .qa-input/input-video
+            VIDEO_FILE=".qa-input/input-video"
+          else
+            case "$VIDEO_PATH" in
+              /*|*..*) echo "video_path must be a repository-relative path without '..'." >&2; exit 2 ;;
+            esac
+            VIDEO_FILE="$VIDEO_PATH"
+          fi
+          test -s "$VIDEO_FILE"
+          echo "VIDEO_FILE=$VIDEO_FILE" >> "$GITHUB_ENV"
+
+      - name: Validate reference file path
+        env:
+          REFERENCE_JSON: ${{ inputs.reference_json }}
+        run: |
+          set -euo pipefail
+          if [ -n "$REFERENCE_JSON" ]; then
+            case "$REFERENCE_JSON" in
+              /*|*..*) echo "reference_json must be repository-relative and contain no '..'." >&2; exit 2 ;;
+            esac
+            test -s "$REFERENCE_JSON"
+          fi
+          echo "REFERENCE_JSON=$REFERENCE_JSON" >> "$GITHUB_ENV"
+
+      - name: Run technical QA
+        run: |
+          set -euo pipefail
+          if [ -n "$REFERENCE_JSON" ]; then
+            python .github/scripts/video_qa.py --video "$VIDEO_FILE" --reference-json "$REFERENCE_JSON" --output-dir video-qa-report
+          else
+            python .github/scripts/video_qa.py --video "$VIDEO_FILE" --output-dir video-qa-report
+          fi
+
+      - name: Upload QA report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: studio-video-qa-report
+          path: video-qa-report/
+          if-no-files-found: warn
+          retention-days: 30
