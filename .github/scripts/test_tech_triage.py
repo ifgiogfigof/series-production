@@ -8,7 +8,7 @@ from tech_triage import CATEGORIES, build_report, redact
 
 class TechTriageTests(unittest.TestCase):
     def test_all_categories_have_checklists(self):
-        self.assertGreaterEqual(len(CATEGORIES), 8)
+        self.assertGreaterEqual(len(CATEGORIES), 14)
         for category, details in CATEGORIES.items():
             with self.subTest(category=category):
                 self.assertTrue(details["label"])
