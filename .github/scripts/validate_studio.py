@@ -38,6 +38,11 @@ AUTOMATION_FILES = (
     ".github/workflows/studio-tech-support.yml",
 )
 PROJECT_ROOTS = ("Серіали", "Статичні-проєкти")
+SPECIAL_PROJECTS = {
+    # This biography project deliberately has no HANDOFF.md; its canon defines
+    # a separate three-file schema that the generic project rule must not alter.
+    "Фільми/Святослав-робочий-проєкт": ("CANON.md", "ІСТОРІЯ.md", "LOG.md"),
+}
 
 
 def main() -> int:
@@ -100,6 +105,27 @@ def main() -> int:
                     errors.append(f"Project memory file is empty: {relative}")
                 else:
                     checked += 1
+
+    for relative, required_files in SPECIAL_PROJECTS.items():
+        project_dir = ROOT / relative
+        if not project_dir.is_dir():
+            errors.append(f"Required special project directory is missing: {relative}/")
+            continue
+        for name in required_files:
+            path = project_dir / name
+            file_relative = path.relative_to(ROOT).as_posix()
+            if not path.is_file():
+                errors.append(f"Special project memory file is missing: {file_relative}")
+            elif not path.read_text(encoding="utf-8").strip():
+                errors.append(f"Special project memory file is empty: {file_relative}")
+            else:
+                checked += 1
+        forbidden_handoff = project_dir / "HANDOFF.md"
+        if forbidden_handoff.exists():
+            errors.append(
+                f"Special project structure forbids HANDOFF.md: "
+                f"{forbidden_handoff.relative_to(ROOT).as_posix()}"
+            )
 
     if errors:
         print("STUDIO GUARD: FAILED")
