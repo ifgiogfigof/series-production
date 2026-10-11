@@ -1,37 +1,37 @@
-name: Studio Console
+name: Studio Console — керування студією
 
 on:
   workflow_dispatch:
     inputs:
       action:
-        description: "Select a Studio utility"
+        description: "Що потрібно зробити?"
         required: true
         type: choice
         options:
-          - system-check
-          - checkpoint
-          - incident-report
+          - Перевірити систему
+          - Створити контрольну точку
+          - Створити звіт про проблему
       category:
-        description: "Category for incident-report"
+        description: "Категорія проблеми (для звіту)"
         required: false
         type: choice
         options:
-          - flow-access
-          - flow-generation
-          - flow-rate-limit
-          - policy-block
-          - model-feature-mismatch
-          - character-consistency
-          - reference-asset
-          - image-generation
-          - prompt-start-frame
-          - audio-dialogue
-          - video-export
-          - browser-performance
-          - github-automation
-          - other
+          - Доступ до Google Flow
+          - Генерація у Google Flow
+          - Ліміт генерацій
+          - Блокування правилами сервісу
+          - Функція моделі не відповідає очікуванням
+          - Непослідовність персонажа
+          - Проблема з референсом
+          - Генерація зображення
+          - Початковий кадр промпту
+          - Звук або діалоги
+          - Експорт відео
+          - Повільна робота браузера
+          - Автоматизація GitHub
+          - Інше
       priority:
-        description: "Incident priority"
+        description: "Наскільки термінова проблема (P0 — найвища)"
         required: false
         type: choice
         options:
@@ -40,15 +40,15 @@ on:
           - P2
           - P3
       symptom:
-        description: "Short symptom description; never include secrets"
+        description: "Коротко опиши, що саме не працює. Не додавай паролі чи секрети."
         required: false
         type: string
       project:
-        description: "Project or scene (optional)"
+        description: "Назва проєкту або сцени (необов’язково)"
         required: false
         type: string
       stage:
-        description: "Workflow stage (optional)"
+        description: "На якому етапі виникла проблема (необов’язково)"
         required: false
         type: string
 
@@ -61,23 +61,23 @@ concurrency:
 
 jobs:
   console:
-    name: Run selected Studio utility
+    name: Виконання вибраної дії
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out main branch
+      - name: Отримати актуальні файли main
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
 
-      - name: Set up Python
+      - name: Підготувати Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Run system checks
-        if: inputs.action == 'system-check'
+      - name: Перевірити систему
+        if: inputs.action == 'Перевірити систему'
         run: |
           set -euo pipefail
           python .github/scripts/validate_studio.py
@@ -86,21 +86,19 @@ jobs:
           (cd .github/scripts && python -m unittest test_download_public_video.py)
           mkdir -p studio-console-output
           {
-            echo "# Studio Console — system check"
+            echo "# Studio Console — перевірка системи"
             echo
-            echo "Validation, queue checks, triage tests, and downloader safety tests passed."
-            echo "This run does not execute creative work or test an external Google Flow account."
+            echo "Усі налаштовані перевірки структури, черги завдань і тести пройшли успішно."
+            echo "Цей запуск не перевіряє ваш обліковий запис Google Flow і не виконує творчу роботу."
             echo
-            echo "- Repository ref: main"
-            echo "- Commit: $(git rev-parse HEAD)"
+            echo "- Гілка репозиторію: main"
+            echo "- Перевірений коміт: $(git rev-parse HEAD)"
           } > studio-console-output/system-check.md
 
-      - name: Create and persist recovery checkpoint
-        if: inputs.action == 'checkpoint'
+      - name: Створити й зберегти контрольну точку
+        if: inputs.action == 'Створити контрольну точку'
         run: |
           set -euo pipefail
-          # Anchor the checkpoint to the checked-out main commit, not the ref
-          # that happened to be selected when Run workflow was opened.
           GITHUB_SHA="$(git rev-parse HEAD)" python .github/scripts/create_checkpoint.py
           mkdir -p studio-console-output
           cp STUDIO/CHECKPOINTS/checkpoint-*.md studio-console-output/
@@ -111,20 +109,37 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
 
-      - name: Generate technical incident report
-        if: inputs.action == 'incident-report'
+      - name: Створити технічний звіт про проблему
+        if: inputs.action == 'Створити звіт про проблему'
         env:
-          CATEGORY: ${{ inputs.category }}
+          CATEGORY_LABEL: ${{ inputs.category }}
           PRIORITY: ${{ inputs.priority }}
           SYMPTOM: ${{ inputs.symptom }}
           PROJECT: ${{ inputs.project }}
           STAGE: ${{ inputs.stage }}
         run: |
           set -euo pipefail
-          if [ -z "$CATEGORY" ] || [ -z "$SYMPTOM" ]; then
-            echo "Choose a category and describe the symptom for incident-report." >&2
+          if [ -z "$CATEGORY_LABEL" ] || [ -z "$SYMPTOM" ]; then
+            echo "Вибери категорію та опиши проблему." >&2
             exit 2
           fi
+          case "$CATEGORY_LABEL" in
+            "Доступ до Google Flow") CATEGORY="flow-access" ;;
+            "Генерація у Google Flow") CATEGORY="flow-generation" ;;
+            "Ліміт генерацій") CATEGORY="flow-rate-limit" ;;
+            "Блокування правилами сервісу") CATEGORY="policy-block" ;;
+            "Функція моделі не відповідає очікуванням") CATEGORY="model-feature-mismatch" ;;
+            "Непослідовність персонажа") CATEGORY="character-consistency" ;;
+            "Проблема з референсом") CATEGORY="reference-asset" ;;
+            "Генерація зображення") CATEGORY="image-generation" ;;
+            "Початковий кадр промпту") CATEGORY="prompt-start-frame" ;;
+            "Звук або діалоги") CATEGORY="audio-dialogue" ;;
+            "Експорт відео") CATEGORY="video-export" ;;
+            "Повільна робота браузера") CATEGORY="browser-performance" ;;
+            "Автоматизація GitHub") CATEGORY="github-automation" ;;
+            "Інше") CATEGORY="other" ;;
+            *) echo "Невідома категорія проблеми." >&2; exit 2 ;;
+          esac
           mkdir -p studio-console-output
           python .github/scripts/tech_triage.py \
             --category "$CATEGORY" \
@@ -134,7 +149,7 @@ jobs:
             --stage "${STAGE:-Не вказано}" \
             --output studio-console-output/incident-report.md
 
-      - name: Upload console output
+      - name: Додати результат запуску для завантаження
         if: always()
         uses: actions/upload-artifact@v4
         with:
