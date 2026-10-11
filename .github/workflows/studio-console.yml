@@ -92,7 +92,7 @@ jobs:
             echo "This run does not execute creative work or test an external Google Flow account."
             echo
             echo "- Repository ref: main"
-            echo "- Commit: $GITHUB_SHA"
+            echo "- Commit: $(git rev-parse HEAD)"
           } > studio-console-output/system-check.md
 
       - name: Create and persist recovery checkpoint
