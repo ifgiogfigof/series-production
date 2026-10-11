@@ -34,6 +34,18 @@ jobs:
           test -s "$checkpoint"
       - name: Validate task queue
         run: python .github/scripts/studio_queue.py
+      - name: Test technical incident triage
+        working-directory: .github/scripts
+        run: python -m unittest test_tech_triage.py
+      - name: Smoke-test technical incident report
+        run: |
+          python .github/scripts/tech_triage.py \
+            --category flow-generation \
+            --priority P1 \
+            --symptom "Synthetic CI test: generation fails" \
+            --output .tech-support-test/incident-report.md
+          test -s .tech-support-test/incident-report.md
+          grep -q "Контрольний список діагностики" .tech-support-test/incident-report.md
       - name: Install FFmpeg for video QA smoke test
         run: |
           sudo apt-get update
