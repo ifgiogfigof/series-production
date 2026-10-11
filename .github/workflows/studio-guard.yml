@@ -46,10 +46,14 @@ jobs:
             --output .tech-support-test/incident-report.md
           test -s .tech-support-test/incident-report.md
           grep -q "Контрольний список діагностики" .tech-support-test/incident-report.md
-      - name: Install FFmpeg for video QA smoke test
+      - name: Ensure FFmpeg is available for video QA smoke test
         run: |
-          sudo apt-get update
-          sudo apt-get install --yes ffmpeg
+          if command -v ffmpeg >/dev/null 2>&1; then
+            ffmpeg -version | head -n 2
+          else
+            sudo apt-get update
+            sudo apt-get install --yes ffmpeg
+          fi
       - name: Smoke-test technical video QA
         run: |
           set -euo pipefail
