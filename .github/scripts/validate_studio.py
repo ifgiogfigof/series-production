@@ -22,15 +22,20 @@ STUDIO_DOCS = (
     "STUDIO/PRODUCTION-REPORT-TEMPLATE.md",
     "STUDIO/VIDEO-QA.md",
     "STUDIO/RECOVERY.md",
+    "STUDIO/TECHNICAL-DEPARTMENT.md",
+    "STUDIO/GOOGLE-FLOW-TROUBLESHOOTING.md",
 )
 AUTOMATION_FILES = (
     ".github/scripts/validate_studio.py",
     ".github/scripts/create_checkpoint.py",
     ".github/scripts/studio_queue.py",
     ".github/scripts/video_qa.py",
+    ".github/scripts/tech_triage.py",
+    ".github/scripts/test_tech_triage.py",
     ".github/workflows/studio-guard.yml",
     ".github/workflows/studio-checkpoint.yml",
     ".github/workflows/studio-video-qa.yml",
+    ".github/workflows/studio-tech-support.yml",
 )
 PROJECT_ROOTS = ("Серіали", "Статичні-проєкти")
 
