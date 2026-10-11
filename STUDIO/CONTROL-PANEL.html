@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Control — Series Production</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f8,#111318);--panel:light-dark(#fff,#1b1e25);--text:light-dark(#20242c,#f3f4f6);--muted:light-dark(#656d7b,#a4adbb);--line:light-dark(#dce0e7,#353a45);--accent:light-dark(#354fe5,#91a2ff)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:900px;margin:auto;padding:24px}.head{display:flex;gap:14px;align-items:center;margin-bottom:22px}.logo{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:var(--line);font-size:26px}.muted{color:var(--muted)}h1{font-size:25px;margin:0}h2{font-size:18px;margin:0 0 12px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}label{display:block;font-size:14px;font-weight:650;margin:10px 0 5px}input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}textarea{min-height:88px;resize:vertical}.buttons{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}button,.link{border:1px solid var(--line);border-radius:11px;padding:11px 14px;background:var(--panel);color:var(--text);font:inherit;font-weight:650;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}button.primary{background:var(--accent);color:white;border-color:transparent}button:hover,.link:hover{filter:brightness(1.08)}#status{min-height:1.5em;color:var(--muted);font-size:13px;margin-top:8px}.small{font-size:13px}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.list a{justify-content:flex-start}@media(max-width:620px){.wrap{padding:14px}.grid,.list{grid-template-columns:1fr}.panel{padding:15px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="head"><div class="logo">🎬</div><div><h1>Studio Control</h1><div class="muted">Series Production · панель виробництва відео</div></div></header>
+  <section class="panel">
+    <h2>1. Створити ТЗ та промпт</h2>
+    <label for="topic">Тема відео *</label><textarea id="topic" placeholder="Наприклад: нічний заїзд Brabus G 900 у Дубаї"></textarea>
+    <label for="project">Проєкт (необов'язково)</label><input id="project" placeholder="Назва проєкту">
+    <div class="grid">
+      <div><label for="format">Формат кадру</label><select id="format"><option>9:16</option><option>16:9</option><option>1:1</option></select></div>
+      <div><label for="duration">Тривалість</label><select id="duration"><option>6–10 секунд</option><option selected>15–30 секунд</option><option>30–60 секунд</option><option>Автоматично</option></select></div>
+      <div><label for="style">Стиль</label><select id="style"><option>Кінематографічний</option><option>3D CGI</option><option>2D аніме</option><option>Рекламний монтаж</option><option>Підібрати автоматично</option></select></div>
+      <div><label for="platform">Платформа</label><select id="platform"><option>TikTok / Shorts / Reels</option><option>YouTube</option><option>Особистий проєкт</option></select></div>
+      <div><label for="language">Мова</label><select id="language"><option>Українська</option><option>Англійська</option><option>Без озвучення</option></select></div>
+      <div><label for="voice">Голос</label><select id="voice"><option>За потреби</option><option>Чоловічий</option><option>Жіночий</option><option>Без голосу</option></select></div>
+    </div>
+    <div class="buttons"><button class="primary" id="brief">Створити ТЗ у буфер обміну</button><button id="prompt">Створити промпт</button><button id="chat">Підготувати запит для ChatGPT</button></div>
+    <div id="status" role="status" aria-live="polite"></div>
+    <p class="muted small">Ця сторінка готує текст і відкриває реальні інструменти. Генерація кліпу відбувається в InVideo або іншому підключеному відеогенераторі, а не всередині цієї статичної сторінки.</p>
+  </section>
+  <section class="panel"><h2>2. Відкрити інструменти GitHub</h2><div class="list">
+    <a class="link" href="https://github.com/ifgiogfigof/series-production/actions/workflows/studio-video-brief.yml">📝 Запустити створення ТЗ</a>
+    <a class="link" href="https://github.com/ifgiogfigof/series-production/actions/workflows/studio-console.yml">🧰 Studio Console</a>
+    <a class="link" href="https://github.com/ifgiogfigof/series-production/actions/workflows/studio-video-qa.yml">🔎 Перевірити відео</a>
+    <a class="link" href="https://github.com/ifgiogfigof/series-production/blob/main/STUDIO/CHATGPT-CONTROL-PANEL.md">📘 Панель для нового чату</a>
+  </div></section>
+  <section class="panel"><h2>3. Швидкі команди</h2><div class="buttons">
+    <button data-task="projects">Мої проєкти InVideo</button><button data-task="generations">Статус генерацій</button><button data-task="edit">Монтаж кліпу</button><button data-task="export">Експорт відео</button><button data-task="qa">Перевірка якості</button><button data-task="studio">Перевірити Studio</button>
+  </div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function details(){return {topic:$('topic').value.trim(),project:$('project').value.trim()||'Не вказано',format:$('format').value,duration:$('duration').value,style:$('style').value,platform:$('platform').value,language:$('language').value,voice:$('voice').value}}
+function briefText(){const d=details();if(!d.topic)throw Error('Введи тему відео.');return '# ТЕХНІЧНЕ ЗАВДАННЯ НА ВІДЕО\n\nТема: '+d.topic+'\nПроєкт: '+d.project+'\nФормат: '+d.format+'\nТривалість: '+d.duration+'\nСтиль: '+d.style+'\nПлатформа: '+d.platform+'\nМова: '+d.language+'\nОзвучення: '+d.voice+'\n\nСЦЕНИ\n1. Зачіпка: одразу показати головний об’єкт і атмосферу.\n2. Розвиток: 2–4 послідовні дії з конкретним рухом камери, світлом і звуком.\n3. Фінал: виразний завершальний кадр без випадкового обриву.\n\nВИМОГИ\n- Послідовність і причинно-наслідковий зв’язок між сценами.\n- Сталі зовнішність персонажів, одяг, реквізит і локації.\n- Не додавати зайвих персонажів, тексту або реплік.\n- Перевірити кадрування, звук, темп і відповідність темі.\n\nБАЗОВИЙ ПРОМПТ\nСтвори відео на тему '+d.topic+'. Формат '+d.format+', тривалість '+d.duration+', стиль '+d.style+', платформа '+d.platform+'. Мова '+d.language+', озвучення '+d.voice+'. Побудуй логічну послідовність сцен; для кожної вкажи дію, камеру, освітлення, звук і перехід. Зберігай сталість персонажів та об’єктів. Не додавай неузгоджених деталей.'}
+async function copy(text){try{await navigator.clipboard.writeText(text);$('status').textContent='Готово: текст скопійовано. Встав його в потрібний інструмент.'}catch(e){const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();const ok=document.execCommand('copy');area.remove();$('status').textContent=ok?'Готово: текст скопійовано.':'Не вдалося скопіювати автоматично — виділи текст у полі нижче.'}}
+$('brief').addEventListener('click',()=>{try{copy(briefText())}catch(e){$('status').textContent=e.message}});
+$('prompt').addEventListener('click',()=>{try{const d=details();if(!d.topic)throw Error('Введи тему відео.');copy('Створи відео: '+d.topic+'. Формат '+d.format+', тривалість '+d.duration+', стиль '+d.style+', платформа '+d.platform+', мова '+d.language+', голос '+d.voice+'. Склади логічні сцени, опиши камеру, рух, світло, звук і переходи; збережи сталість персонажів та реквізиту.')}catch(e){$('status').textContent=e.message}});
+$('chat').addEventListener('click',()=>{try{const text='Запусти створення відео через доступний InVideo-інструмент. На основі цього брифу створи проєкт і передай завдання генератору. Поверни посилання та фактичний статус; не заявляй про завершення до підтвердження.\n\n'+briefText();copy(text)}catch(e){$('status').textContent=e.message}});
+const tasks={projects:'Покажи мої проєкти InVideo та посилання, щоб я міг продовжити потрібний.',generations:'Перевір статус останніх генерацій InVideo і покажи посилання на результати.',edit:'Допоможи змонтувати потрібний кліп в InVideo. Спочатку знайди проєкт, потім виконай запитані зміни.',export:'Допоможи експортувати готовий кліп з InVideo і надай посилання на результат.',qa:'Перевір відео на відповідність ТЗ, сталість персонажів, кадрування, звук і помилки.',studio:'Перевір репозиторій ifgiogfigof/series-production: доступні workflow, чергу завдань, тести й останні результати.'};
+document.querySelectorAll('[data-task]').forEach(b=>b.addEventListener('click',()=>copy(tasks[b.dataset.task])));
+</script>
+</body>
+</html>
