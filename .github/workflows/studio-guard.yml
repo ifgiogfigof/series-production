@@ -32,3 +32,20 @@ jobs:
           checkpoint="$(find STUDIO/CHECKPOINTS -maxdepth 1 -type f -name 'checkpoint-*.md' -print -quit)"
           test -n "$checkpoint"
           test -s "$checkpoint"
+      - name: Validate task queue
+        run: python .github/scripts/studio_queue.py
+      - name: Install FFmpeg for video QA smoke test
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+      - name: Smoke-test technical video QA
+        run: |
+          set -euo pipefail
+          mkdir -p .qa-test
+          ffmpeg -hide_banner -loglevel error \
+            -f lavfi -i testsrc=duration=3:size=320x240:rate=24 \
+            -f lavfi -i sine=frequency=1000:duration=3 \
+            -shortest -c:v libx264 -pix_fmt yuv420p -c:a aac .qa-test/sample.mp4
+          python .github/scripts/video_qa.py --video .qa-test/sample.mp4 --output-dir .qa-test/report
+          test -s .qa-test/report/report.md
+          test -s .qa-test/report/report.json
