@@ -23,3 +23,7 @@ Use the Studio Tech Support workflow to create a deterministic diagnostic checkl
 ## Checkpoint boundary
 
 A checkpoint stores repository state only. It cannot save an unsaved ChatGPT conversation, detect a ChatGPT session closing, or include video files that were never committed or supplied to the QA workflow.
+
+## Video-ready event
+
+When resuming a workflow where the producer reported a clip as ready, read STUDIO/VIDEO-READY-PROTOCOL.md and the latest project LOG/HANDOFF. Preserve the reported-ready status separately from technical QA; do not claim QA PASS unless an accessible file was actually checked. Respect special project file rules.
