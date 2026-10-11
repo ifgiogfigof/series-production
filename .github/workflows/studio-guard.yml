@@ -37,6 +37,9 @@ jobs:
       - name: Test technical incident triage
         working-directory: .github/scripts
         run: python -m unittest test_tech_triage.py
+      - name: Test public video downloader safety
+        working-directory: .github/scripts
+        run: python -m unittest test_download_public_video.py
       - name: Smoke-test technical incident report
         run: |
           python .github/scripts/tech_triage.py \
