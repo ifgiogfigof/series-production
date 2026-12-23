@@ -26,6 +26,7 @@
 
 **Prompt (English):**
 
+```text
 Create a premium, photorealistic studio product-photography scene designed for a 1:43 scale collectible model car. The scene must be completely empty: no car, no miniature vehicle, no people, no hands, no packaging, no tools, no labels, no logos, and no text. Keep the upper-left corner clear and reserved for the authentic current logo of the vehicle manufacturer; do not generate a logo in this empty reference.
 
 At the center of the composition, place one simple, low-profile rectangular display platform with a refined matte-black finish. It should have subtly rounded edges, realistic molded-plastic material, believable thickness, and a perfectly flat, unobstructed top surface sized for a 1:43 scale model car. The platform must be clearly visible against the background, with a subtle edge highlight and realistic contact shadow.
@@ -35,6 +36,7 @@ Use a deep, seamless pure-black studio background with no visible room, walls, h
 Camera at a slightly elevated front three-quarter macro product-photography angle. Keep the platform centered, fully visible, and surrounded by generous black negative space. Reserve a clean caption area for the vehicle identification title to be added during the car-insertion step. Keep a distinct, unobstructed area in the upper-left corner for the vehicle manufacturer's current official logo, which will be added only during the car-insertion step. Do not invent a collection logo. No text or logo should be generated in this empty-scene reference.
 
 The result should look like a luxury miniature-car display set, not a full-size automotive photoshoot. No vehicle of any kind.
+```
 
 **Незмінні елементи референсу:** чорний фон, платформа, ракурс камери, кадрування та напрямок/характер білого світла. Верхня зона залишається порожньою — логотип не генерувати.
 
@@ -48,6 +50,7 @@ The result should look like a luxury miniature-car display set, not a full-size 
 
 **Prompt (English):**
 
+```text
 Use the supplied real-car photograph as the sole identity reference for the vehicle, and use the supplied empty black-background spotlight scene as the exact composition, platform, and lighting reference.
 
 Create a highly realistic 1:43 scale collectible die-cast model of the exact car shown in the vehicle photograph. Preserve its recognizable identity with maximum fidelity: same make and model, generation, body style, overall proportions, body color, visible trim, grille design, headlights, taillights, windows, mirrors, bumpers, wheel design, tires, and all distinctive details that are actually visible in the source photograph. Do not redesign, modernize, simplify, or substitute the vehicle with a similar-looking model. Do not invent details that cannot be established from the reference.
@@ -61,6 +64,7 @@ Only add the car. Do not alter, replace, move, resize, or redesign the platform,
 Add a clean, refined, highly legible vehicle identification title as part of the final image. The title must contain these information fields: [MAKE] [MODEL / NAME] and [PRODUCTION START YEAR]–[PRODUCTION END YEAR]. Use the verified production years for the exact model/generation shown, not the year of the photographed individual car and not an assumed model-year range. If production is still ongoing, use [START YEAR]–present. If the exact production period cannot be verified, do not guess; leave the year field out and request confirmation. Use restrained premium typography, accurate spelling, clean kerning, and strong legibility. Place the title in the reserved caption area without covering or touching the miniature car. Do not add a miniature manufacturer brand, invented badge, slogan, or collection logo.
 
 The final image must be a macro product photograph: the 1:43 miniature should occupy a substantial part of the frame and show crisp, convincing miniature details, while the entire car remains visible from bumper to bumper, including all wheels. Preserve the full display podium/platform in frame. This is a macro close-up of a miniature collectible, not a cropped detail shot and not a full-size vehicle.
+```
 
 ---
 
