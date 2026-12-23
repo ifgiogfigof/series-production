@@ -9,7 +9,7 @@
 3. Для кожного нового автомобіля використовувати відповідну пару: фото реального авто + порожній scene reference + промпт 3 або 4.
 4. Не змінювати платформу, стіл, фон, композицію та світло під час підстановки іншої машини. Змінюється тільки автомобіль.
 
-У всіх випадках ціль — фізично правдоподібна колекційна модель у масштабі 1:43, а не повнорозмірний автомобіль.
+У всіх випадках ціль — фізично правдоподібна колекційна модель у масштабі 1:43, а не повнорозмірний автомобіль. Фінальні зображення з автомобілем мають бути макрокадрами предметної фотографії: модель велика й детально читається, але повністю залишається в кадрі. На кожному фінальному зображенні обов’язково є текстова назва автомобіля: марка, модель/назва, рік початку виробництва та рік завершення виробництва.
 
 ---
 
@@ -23,9 +23,9 @@ Create a premium, photorealistic product-photography scene for displaying a 1:43
 
 Place one simple, elegant, low-profile rectangular display podium at the center of a clean tabletop. The podium is made of realistic matte black molded plastic, with subtly rounded edges, a restrained thin profile, and a flat upper surface large enough to hold a 1:43 scale model car. The podium must be fully visible and physically plausible, with believable thickness and contact shadows.
 
-The tabletop is a refined neutral warm light-gray studio surface with a very subtle fine texture. Use a seamless, softly graduated warm-gray background with no visible horizon clutter and no additional objects. Camera at a slightly elevated front three-quarter product-photography angle, with enough negative space around the empty podium. Soft, broad studio key light, gentle fill, natural contact shadows, realistic material response, crisp focus, premium catalog photography.
+The tabletop is a refined neutral warm light-gray studio surface with a very subtle fine texture. Use a seamless, softly graduated warm-gray background with no visible horizon clutter and no additional objects. Camera at a slightly elevated front three-quarter macro product-photography angle, with enough negative space around the empty podium. Soft, broad studio key light, gentle fill, natural contact shadows, realistic material response, crisp focus, premium catalog photography.
 
-Keep the podium centered and leave clear space above it. The empty upper surface must remain unobstructed and clearly visible so a miniature car can be added later. No vehicle of any kind.
+Keep the podium centered and leave clear space above it. The empty upper surface must remain unobstructed and clearly visible so a miniature car can be added later. Reserve a clean caption area for the vehicle identification title to be added later. No vehicle of any kind.
 
 **Незмінні елементи референсу:** стіл, фон, подіум, ракурс камери, кадрування та схема освітлення.
 
@@ -43,7 +43,7 @@ At the center of the composition, place one simple, low-profile rectangular disp
 
 Use a deep, seamless pure-black studio background with no visible room, walls, horizon, furniture, or extra objects. Illuminate the empty platform area with one clean, controlled white spotlight from above and slightly in front, creating a bright, elegant pool of light while allowing the surrounding background to remain deep black. Add only restrained fill and subtle rim separation; avoid colored lighting, haze, smoke, theatrical beams, or blown-out highlights.
 
-Camera at a slightly elevated front three-quarter product-photography angle. Keep the platform centered, fully visible, and surrounded by generous black negative space. Leave the upper area of the frame clean and empty for possible collection branding to be added later in a separate design step. No text or logo should be generated.
+Camera at a slightly elevated front three-quarter macro product-photography angle. Keep the platform centered, fully visible, and surrounded by generous black negative space. Reserve a clean caption area for the vehicle identification title to be added during the car-insertion step. Keep any separate collection-branding area empty; do not invent a collection logo. No text should be generated in this empty-scene reference.
 
 The result should look like a luxury miniature-car display set, not a full-size automotive photoshoot. No vehicle of any kind.
 
@@ -67,6 +67,10 @@ Place the miniature car naturally and securely on the exact empty display podium
 
 Only add the car. Do not alter, replace, move, resize, or redesign the podium or any part of the environment. Do not add packaging, people, hands, extra props, text, watermarks, manufacturer branding, or a collection logo. Keep the entire miniature car and the full podium within the frame.
 
+Add a clean, refined, highly legible vehicle identification title as part of the final image. The title must contain these information fields: [MAKE] [MODEL / NAME] and [PRODUCTION START YEAR]–[PRODUCTION END YEAR]. Use the verified production years for the exact model/generation shown, not the year of the photographed individual car and not an assumed model-year range. If production is still ongoing, use [START YEAR]–present. If the exact production period cannot be verified, do not guess; leave the year field out and request confirmation. Use restrained premium typography, accurate spelling, clean kerning, and strong legibility. Place the title in the reserved caption area without covering or touching the miniature car. Do not add a miniature manufacturer brand, invented badge, slogan, or collection logo.
+
+The final image must be a macro product photograph: the 1:43 miniature should occupy a substantial part of the frame and show crisp, convincing miniature details, while the entire car remains visible from bumper to bumper, including all wheels. Preserve the full display podium/platform in frame. This is a macro close-up of a miniature collectible, not a cropped detail shot and not a full-size vehicle.
+
 ---
 
 ## PROMPT 4 — Insert Reference Car into Black Background / White Spotlight Scene
@@ -85,6 +89,10 @@ Place the miniature car naturally and securely on the exact display platform fro
 
 Only add the car. Do not alter, replace, move, resize, or redesign the platform, background, camera composition, or lighting setup. Keep the upper branding area empty. Do not generate any text, logo, watermark, packaging, people, hands, or extra props. Keep the entire miniature car and the full platform within the frame.
 
+Add a clean, refined, highly legible vehicle identification title as part of the final image. The title must contain these information fields: [MAKE] [MODEL / NAME] and [PRODUCTION START YEAR]–[PRODUCTION END YEAR]. Use the verified production years for the exact model/generation shown, not the year of the photographed individual car and not an assumed model-year range. If production is still ongoing, use [START YEAR]–present. If the exact production period cannot be verified, do not guess; leave the year field out and request confirmation. Use restrained premium typography, accurate spelling, clean kerning, and strong legibility. Place the title in the reserved caption area without covering or touching the miniature car. Do not add a miniature manufacturer brand, invented badge, slogan, or collection logo.
+
+The final image must be a macro product photograph: the 1:43 miniature should occupy a substantial part of the frame and show crisp, convincing miniature details, while the entire car remains visible from bumper to bumper, including all wheels. Preserve the full display podium/platform in frame. This is a macro close-up of a miniature collectible, not a cropped detail shot and not a full-size vehicle.
+
 ---
 
 ## Загальні правила застосування
@@ -92,7 +100,10 @@ Only add the car. Do not alter, replace, move, resize, or redesign the platform,
 - У промптах 3 і 4 фото реального автомобіля відповідає тільки за ідентичність авто; порожній scene reference відповідає за сцену та композицію.
 - Якщо інструмент підтримує кілька image references, явно призначати ролі: **Vehicle Identity Reference** та **Scene/Layout Reference**.
 - Не дозволяти моделі перетворювати платформу на дорогу, підлогу чи автомобільний стенд іншої форми.
-- Не обрізати колеса, бампери або платформу. Увесь автомобіль має бути в кадрі.
+- Фінальне зображення з автомобілем — макрокадр: машина займає значну частину кадру, дрібні деталі чіткі, але весь автомобіль від бампера до бампера та вся платформа/подіум залишаються в кадрі.
+- На кожному фінальному зображенні обов’язково додавати читабельну назву: марка, модель/назва, роки початку й завершення виробництва відповідної моделі/покоління. Роки мають бути перевіреними; не підміняти їх роком випуску конкретного екземпляра або модельним роком.
+- Якщо виробництво триває, використовувати формат «рік початку–дотепер». Якщо період виробництва точно не встановлено, не вигадувати роки — запросити уточнення.
+- Назва має бути присутня в обох форматах — на подіумі та на чорному фоні — у зарезервованій зоні, не перекриваючи автомобіль.
 - Якщо фото авто показує лише один ракурс, відтворювати лише видимі й обґрунтовані особливості; не вигадувати приховану сторону.
 - Логотип колекції додавати окремим контрольованим етапом після затвердження його дизайну. Не просити генератор вигадувати напис.
 - Після затвердження порожнього референсу не змінювати його між автомобілями. Це постійний шаблон сцени.
