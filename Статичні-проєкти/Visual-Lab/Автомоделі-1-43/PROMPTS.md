@@ -1,0 +1,98 @@
+# Універсальні промпти — автомоделі 1:43
+
+Цей файл містить чотири базові промпти для стабільної презентації колекційних моделей масштабу 1:43.
+
+## Як працює система
+
+1. Спочатку згенерувати порожній референс сцени за промптом 1 або 2.
+2. Зберегти затверджене зображення як незмінний scene reference.
+3. Для кожного нового автомобіля використовувати відповідну пару: фото реального авто + порожній scene reference + промпт 3 або 4.
+4. Не змінювати платформу, стіл, фон, композицію та світло під час підстановки іншої машини. Змінюється тільки автомобіль.
+
+У всіх випадках ціль — фізично правдоподібна колекційна модель у масштабі 1:43, а не повнорозмірний автомобіль.
+
+---
+
+## PROMPT 1 — Empty Plastic Display Podium / Tabletop
+
+**Призначення:** створити базовий порожній референс для формату з пластиковим подіумом. Автомобіля в кадрі ще немає.
+
+**Prompt (English):**
+
+Create a premium, photorealistic product-photography scene for displaying a 1:43 scale collectible die-cast model car. The scene must be completely empty: no car, no miniature vehicle, no people, no hands, no packaging, no tools, no labels, no logos, and no text.
+
+Place one simple, elegant, low-profile rectangular display podium at the center of a clean tabletop. The podium is made of realistic matte black molded plastic, with subtly rounded edges, a restrained thin profile, and a flat upper surface large enough to hold a 1:43 scale model car. The podium must be fully visible and physically plausible, with believable thickness and contact shadows.
+
+The tabletop is a refined neutral warm light-gray studio surface with a very subtle fine texture. Use a seamless, softly graduated warm-gray background with no visible horizon clutter and no additional objects. Camera at a slightly elevated front three-quarter product-photography angle, with enough negative space around the empty podium. Soft, broad studio key light, gentle fill, natural contact shadows, realistic material response, crisp focus, premium catalog photography.
+
+Keep the podium centered and leave clear space above it. The empty upper surface must remain unobstructed and clearly visible so a miniature car can be added later. No vehicle of any kind.
+
+**Незмінні елементи референсу:** стіл, фон, подіум, ракурс камери, кадрування та схема освітлення.
+
+---
+
+## PROMPT 2 — Empty Black Background / White Spotlight
+
+**Призначення:** створити другий порожній референс — чорна студія з білим спрямованим світлом. Автомобіля в кадрі ще немає.
+
+**Prompt (English):**
+
+Create a premium, photorealistic studio product-photography scene designed for a 1:43 scale collectible model car. The scene must be completely empty: no car, no miniature vehicle, no people, no hands, no packaging, no tools, no labels, no logos, and no text.
+
+At the center of the composition, place one simple, low-profile rectangular display platform with a refined matte-black finish. It should have subtly rounded edges, realistic molded-plastic material, believable thickness, and a perfectly flat, unobstructed top surface sized for a 1:43 scale model car. The platform must be clearly visible against the background, with a subtle edge highlight and realistic contact shadow.
+
+Use a deep, seamless pure-black studio background with no visible room, walls, horizon, furniture, or extra objects. Illuminate the empty platform area with one clean, controlled white spotlight from above and slightly in front, creating a bright, elegant pool of light while allowing the surrounding background to remain deep black. Add only restrained fill and subtle rim separation; avoid colored lighting, haze, smoke, theatrical beams, or blown-out highlights.
+
+Camera at a slightly elevated front three-quarter product-photography angle. Keep the platform centered, fully visible, and surrounded by generous black negative space. Leave the upper area of the frame clean and empty for possible collection branding to be added later in a separate design step. No text or logo should be generated.
+
+The result should look like a luxury miniature-car display set, not a full-size automotive photoshoot. No vehicle of any kind.
+
+**Незмінні елементи референсу:** чорний фон, платформа, ракурс камери, кадрування та напрямок/характер білого світла. Верхня зона залишається порожньою — логотип не генерувати.
+
+---
+
+## PROMPT 3 — Insert Reference Car into Plastic Display Podium Scene
+
+**Призначення:** використати фото конкретного автомобіля та затверджений порожній референс із промпта 1. Перенести авто на подіум, зберігши сцену.
+
+**Prompt (English):**
+
+Use the supplied real-car photograph as the sole identity reference for the vehicle, and use the supplied empty tabletop display-scene image as the exact composition and environment reference.
+
+Create a highly realistic 1:43 scale collectible die-cast model of the exact car shown in the vehicle photograph. Preserve its recognizable identity with maximum fidelity: same make and model, generation, body style, overall proportions, body color, visible trim, grille design, headlights, taillights, windows, mirrors, bumpers, wheel design, tires, and all distinctive details that are actually visible in the source photograph. Do not redesign, modernize, simplify, or substitute the vehicle with a similar-looking model. Do not invent details that cannot be established from the reference.
+
+The result must unmistakably read as a physical 1:43 miniature model, not a full-size car. Show believable miniature-scale construction: realistic die-cast body finish, subtly scaled-down details, appropriate model-part thickness, fine panel lines, miniature glazing, correctly scaled wheels and tires, and physically plausible tiny components.
+
+Place the miniature car naturally and securely on the exact empty display podium from the scene reference. Match the scene reference precisely: preserve the same tabletop, background, podium shape, podium position, camera angle, perspective, framing, depth of field, lighting direction, shadow softness, and overall color balance. The podium must remain visible around and beneath the model. The car must make realistic physical contact with the platform and cast a natural contact shadow.
+
+Only add the car. Do not alter, replace, move, resize, or redesign the podium or any part of the environment. Do not add packaging, people, hands, extra props, text, watermarks, manufacturer branding, or a collection logo. Keep the entire miniature car and the full podium within the frame.
+
+---
+
+## PROMPT 4 — Insert Reference Car into Black Background / White Spotlight Scene
+
+**Призначення:** використати фото конкретного автомобіля та затверджений порожній чорний референс із промпта 2. Перенести авто на платформу, зберігши чорний фон і spotlight.
+
+**Prompt (English):**
+
+Use the supplied real-car photograph as the sole identity reference for the vehicle, and use the supplied empty black-background spotlight scene as the exact composition, platform, and lighting reference.
+
+Create a highly realistic 1:43 scale collectible die-cast model of the exact car shown in the vehicle photograph. Preserve its recognizable identity with maximum fidelity: same make and model, generation, body style, overall proportions, body color, visible trim, grille design, headlights, taillights, windows, mirrors, bumpers, wheel design, tires, and all distinctive details that are actually visible in the source photograph. Do not redesign, modernize, simplify, or substitute the vehicle with a similar-looking model. Do not invent details that cannot be established from the reference.
+
+The result must unmistakably read as a physical 1:43 miniature model, not a full-size car. Show believable miniature-scale construction: realistic die-cast body finish, subtly scaled-down details, appropriate model-part thickness, fine panel lines, miniature glazing, correctly scaled wheels and tires, and physically plausible tiny components.
+
+Place the miniature car naturally and securely on the exact display platform from the empty scene reference. Preserve the scene reference precisely: same deep pure-black background, same platform geometry and position, same camera angle, perspective, framing, and same clean white spotlight direction and intensity. Adapt highlights and shadows only as needed for the car to sit convincingly inside the existing light. The model must be clearly readable against the black background, with controlled white highlights, realistic reflections, and a natural contact shadow on the platform.
+
+Only add the car. Do not alter, replace, move, resize, or redesign the platform, background, camera composition, or lighting setup. Keep the upper branding area empty. Do not generate any text, logo, watermark, packaging, people, hands, or extra props. Keep the entire miniature car and the full platform within the frame.
+
+---
+
+## Загальні правила застосування
+
+- У промптах 3 і 4 фото реального автомобіля відповідає тільки за ідентичність авто; порожній scene reference відповідає за сцену та композицію.
+- Якщо інструмент підтримує кілька image references, явно призначати ролі: **Vehicle Identity Reference** та **Scene/Layout Reference**.
+- Не дозволяти моделі перетворювати платформу на дорогу, підлогу чи автомобільний стенд іншої форми.
+- Не обрізати колеса, бампери або платформу. Увесь автомобіль має бути в кадрі.
+- Якщо фото авто показує лише один ракурс, відтворювати лише видимі й обґрунтовані особливості; не вигадувати приховану сторону.
+- Логотип колекції додавати окремим контрольованим етапом після затвердження його дизайну. Не просити генератор вигадувати напис.
+- Після затвердження порожнього референсу не змінювати його між автомобілями. Це постійний шаблон сцени.
