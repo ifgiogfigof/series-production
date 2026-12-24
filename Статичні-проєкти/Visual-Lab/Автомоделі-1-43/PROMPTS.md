@@ -33,7 +33,7 @@ At the center of the composition, place one simple, low-profile rectangular disp
 
 Use a deep, seamless pure-black studio background with no visible room, walls, horizon, furniture, or extra objects. Illuminate the empty platform area with one clean, controlled white spotlight from above and slightly in front, creating a bright, elegant pool of light while allowing the surrounding background to remain deep black. Add only restrained fill and subtle rim separation; avoid colored lighting, haze, smoke, theatrical beams, or blown-out highlights.
 
-Camera at a slightly elevated front three-quarter macro product-photography angle. Keep the platform centered, fully visible, and surrounded by generous black negative space. Reserve a clean caption area for the vehicle identification title to be added during the car-insertion step. Keep a distinct, unobstructed area in the upper-left corner for the vehicle manufacturer's current official logo, which will be added only during the car-insertion step. Do not invent a collection logo. No text or logo should be generated in this empty-scene reference.
+Camera at a slightly elevated front three-quarter macro product-photography angle from the DRIVER'S SIDE of the vehicle. This is the permanent driver-side presentation: when a car is later inserted, its driver-side flank must face the camera. Arrange the empty platform footprint and composition to support that driver-side view, with the platform fully visible beneath the future car; do not design a passenger-side presentation. Keep the platform fully visible and surrounded by generous black negative space. Reserve a clean caption area for the vehicle identification title to be added during the car-insertion step. Keep a distinct, unobstructed area in the upper-left corner for the vehicle manufacturer's current official logo, which will be added only during the car-insertion step. Do not invent a collection logo. No text or logo should be generated in this empty-scene reference.
 
 The result should look like a luxury miniature-car display set, not a full-size automotive photoshoot. No vehicle of any kind.
 ```
@@ -57,7 +57,7 @@ Create a highly realistic 1:43 scale collectible die-cast model of the exact car
 
 The result must unmistakably read as a physical 1:43 miniature model, not a full-size car. Show believable miniature-scale construction: realistic die-cast body finish, subtly scaled-down details, appropriate model-part thickness, fine panel lines, miniature glazing, correctly scaled wheels and tires, and physically plausible tiny components.
 
-Place the miniature car naturally and securely on the exact display platform from the empty scene reference. Preserve the scene reference precisely: same deep pure-black background, same platform geometry and position, same camera angle, perspective, framing, and same clean white spotlight direction and intensity. Adapt highlights and shadows only as needed for the car to sit convincingly inside the existing light. The model must be clearly readable against the black background, with controlled white highlights, realistic reflections, and a natural contact shadow on the platform.
+Present the miniature from the DRIVER'S SIDE. The camera must show the vehicle's actual driver-side flank, using a front three-quarter view from the driver's side. Place the miniature car naturally and securely on the exact display platform from the empty scene reference, with the platform positioned beneath and supporting the car from this driver-side presentation. Do not use the passenger side as the main visible side. Determine the driver side from the supplied vehicle reference; never mirror or flip the car, steering wheel, or asymmetric details. Preserve the scene reference precisely: same deep pure-black background, same platform geometry and position, same camera angle, perspective, framing, and same clean white spotlight direction and intensity. Adapt highlights and shadows only as needed for the car to sit convincingly inside the existing light. The model must be clearly readable against the black background, with controlled white highlights, realistic reflections, and a natural contact shadow on the platform.
 
 Only add the car. Do not alter, replace, move, resize, or redesign the platform, background, camera composition, or lighting setup. Do not add watermarks, invented branding, packaging, people, hands, or extra props. Add the vehicle manufacturer's authentic current official logo in the upper-left corner of the final image, using the supplied official logo reference where available. It must be the real current brand mark, reproduced accurately without redesign, approximation, distortion, or substitution. Keep it separate from the vehicle itself and visually restrained. If an authoritative logo reference is unavailable, do not fabricate it; request the correct logo asset. Keep the entire miniature car and the full platform within the frame.
 
@@ -81,7 +81,10 @@ The final image must be a macro product photograph: the 1:43 miniature should oc
 
 ## Загальні правила застосування
 
-- У PROMPT 2 фото реального автомобіля відповідає тільки за ідентичність авто; порожній чорний scene reference відповідає за сцену, платформу, світло та композицію.
+- У PROMPT 2 фото реального автомобіля відповідає тільки за ідентичність авто та визначення його справжньої водійської сторони; порожній чорний scene reference відповідає за сцену, платформу, світло та композицію.
+- **Обов'язковий ракурс — сторона водія:** усі автомобілі показувати з боку водія, базово під переднім три чверті. Водійський бік кузова має бути звернений до камери. Пасажирський бік не використовувати як основний.
+- Платформа має бути під автомобілем і підтримувати його в композиції з боку водія; не зміщувати її так, щоб головним став пасажирський бік. Повна платформа й автомобіль мають залишатися в кадрі.
+- Не віддзеркалювати автомобіль заради потрібного ракурсу: зберігати правильне розташування керма та всіх асиметричних деталей. Якщо водійську сторону неможливо визначити за референсом, запросити додаткове фото.
 - Якщо інструмент підтримує кілька image references, явно призначати ролі: **Vehicle Identity Reference** та **Scene/Layout Reference**.
 - Не дозволяти моделі перетворювати платформу на дорогу, підлогу чи автомобільний стенд іншої форми.
 - Фінальне зображення — макрокадр: машина займає значну частину кадру, дрібні деталі чіткі, але весь автомобіль від бампера до бампера та вся платформа залишаються в кадрі.
@@ -92,3 +95,14 @@ The final image must be a macro product photograph: the 1:43 miniature should oc
 - Логотип марки — окремий елемент оформлення у верхньому лівому куті; він не замінює і не змінює емблеми на самій мініатюрі, які відтворюються за фото автомобіля.
 - Логотип колекції не додавати.
 - Після затвердження порожнього чорного референсу не змінювати його між автомобілями. Це постійний шаблон сцени.
+
+
+## Обов'язковий ракурс — сторона водія (2026-12-24)
+
+Це правило застосовується до обох базових промптів і всіх майбутніх автомобілів:
+- Постійний презентаційний бік — **сторона водія**, не пасажира.
+- Базовий ракурс — передній три чверті з боку водія; водійський бік кузова має бути чітко видимим.
+- Порожня сцена PROMPT 1 має бути побудована під цей ракурс, а платформа — розташована й зорієнтована для автомобіля, який буде показаний з боку водія.
+- У PROMPT 2 платформа залишається під автомобілем і підтримує його в цій композиції; камера не переходить на пасажирський бік.
+- Визначати водійську сторону за референсом конкретного автомобіля. Не віддзеркалювати фото, кермо чи асиметричні елементи. Для автомобілів із правим або лівим кермом орієнтуватися на фактичне розташування керма.
+- Якщо водійську сторону не можна впевнено встановити, запросити фото з потрібного боку замість здогадок.
