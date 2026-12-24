@@ -61,12 +61,23 @@ Place the miniature car naturally and securely on the exact display platform fro
 
 Only add the car. Do not alter, replace, move, resize, or redesign the platform, background, camera composition, or lighting setup. Do not add watermarks, invented branding, packaging, people, hands, or extra props. Add the vehicle manufacturer's authentic current official logo in the upper-left corner of the final image, using the supplied official logo reference where available. It must be the real current brand mark, reproduced accurately without redesign, approximation, distortion, or substitution. Keep it separate from the vehicle itself and visually restrained. If an authoritative logo reference is unavailable, do not fabricate it; request the correct logo asset. Keep the entire miniature car and the full platform within the frame.
 
-Add a clean, refined, highly legible vehicle identification title as part of the final image. The title must contain these information fields: [MAKE] [MODEL / NAME] and [PRODUCTION START YEAR]–[PRODUCTION END YEAR]. Use the verified production years for the exact model/generation shown, not the year of the photographed individual car and not an assumed model-year range. If production is still ongoing, use [START YEAR]–present. If the exact production period cannot be verified, do not guess; leave the year field out and request confirmation. Use restrained premium typography, accurate spelling, clean kerning, and strong legibility. Place the title in the reserved caption area without covering or touching the miniature car. Do not add a miniature manufacturer brand, invented badge, slogan, or collection logo.
+Add a clean, refined, highly legible vehicle identification title as part of the final image. The exact full vehicle name must appear in quotation marks, including all distinguishing details for this specific exhibit (make, model, generation, body style/version, and verified production period where applicable). Insert this exact supplied string: [EXACT FULL VEHICLE NAME IN QUOTATION MARKS]. Reproduce it verbatim, including both quotation marks; do not abbreviate, paraphrase, translate, omit distinguishing details, or invent wording. The title must contain these information fields: [MAKE] [MODEL / NAME] and [PRODUCTION START YEAR]–[PRODUCTION END YEAR]. Use the verified production years for the exact model/generation shown, not the year of the photographed individual car and not an assumed model-year range. If production is still ongoing, use [START YEAR]–present. If the exact production period cannot be verified, do not guess; leave the year field out and request confirmation. Use restrained premium typography, accurate spelling, clean kerning, and strong legibility. Place the title in the reserved caption area without covering or touching the miniature car. Do not add a miniature manufacturer brand, invented badge, slogan, or collection logo.
 
 The final image must be a macro product photograph: the 1:43 miniature should occupy a substantial part of the frame and show crisp, convincing miniature details, while the entire car remains visible from bumper to bumper, including all wheels. Preserve the full display podium/platform in frame. This is a macro close-up of a miniature collectible, not a cropped detail shot and not a full-size vehicle.
 ```
 
 ---
+
+
+
+## Точний напис повної назви автомобіля — обов'язково
+
+- На фінальному зображенні назва автомобіля має бути подана **повністю та в лапках**. Лапки обов'язково мають бути видимими як частина напису.
+- Перед генерацією підставити точну назву конкретного експоната замість плейсхолдера: [EXACT FULL VEHICLE NAME IN QUOTATION MARKS].
+- Приклад формату: "Škoda Octavia III Combi дорестайлінг (2012–2017)".
+- Не скорочувати назву до самої марки й моделі. Не пропускати покоління, кузов, версію чи інше уточнення, яке відрізняє цей експонат від інших.
+- Відтворити на зображенні наданий рядок дослівно, з правильними літерами, діакритикою, цифрами, дефісами та лапками. Не перекладати, не перефразовувати й не вигадувати назву.
+- Якщо точний рядок не надано або його складники не підтверджені, запросити уточнення замість самостійного вгадування.
 
 ## Загальні правила застосування
 
